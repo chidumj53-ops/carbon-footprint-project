@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon Footprint Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body onload="checkLogin()">
+
+<div class="container">
+    <h1>🌍 AI Smart Carbon Footprint Calculator</h1>
+
+    <div class="card">
+        <h2>Travel (km per week)</h2>
+        <input type="number" id="travel" placeholder="Enter travel distance in km">
+    </div>
+
+    <div class="card">
+        <h2>Electricity (kWh per month)</h2>
+        <input type="number" id="electricity" placeholder="Enter electricity usage">
+    </div>
+
+    <div class="card">
+        <h2>Food Emission (kg per year)</h2>
+        <input type="number" id="food" placeholder="Enter food emission">
+    </div>
+
+    <div class="btn-group">
+        <button onclick="calculate()">Calculate</button>
+        <button onclick="clearHistory()">Clear History</button>
+        <button onclick="exportCSV()">Export CSV</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <div class="card">
+        <h2>🤖 AI Analysis</h2>
+        <div id="aiAnalysis"></div>
+    </div>
+
+    <div class="card">
+        <h2>🌱 Smart Suggestions</h2>
+        <ul id="tips"></ul>
+    </div>
+
+    <div class="card">
+        <h2>📜 History</h2>
+        <div id="history"></div>
+    </div>
+
+    <div class="card">
+        <h2>📈 Emission Graph</h2>
+        <canvas id="carbonChart"></canvas>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
